@@ -8,7 +8,7 @@
 
 [![CI](https://github.com/kostyk348/sint-historian-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/kostyk348/sint-historian-mcp/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/kostyk348/sint-historian-mcp?sort=semver&color=blue)](https://github.com/kostyk348/sint-historian-mcp/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/sint-historian-mcp/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/sint-historian-mcp/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/sint-historian-mcp?branch=main)](https://github.com/kostyk348/sint-historian-mcp/commits/main)
 
 </div>
